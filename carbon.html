@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  البصمة الكربونية
+        <hr>
+ <hr color="azure " width="50%">    </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>
+        <h2 class="abovetitle" >  البصمة الكربونية</h2>
+         <hr color="azure " width="50%">
+       <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li></li>
+
+                 <li><a href=" energy_saving.html"> ترشيد استهلاك الطاقة</a></li>
+                  <li><a href="carbon.html">   البصمة الكربونية</a></li>
+                <li><a href="water_saving.html">ترشيد استهلاك الماء</a></li>
+         
+             <li><a href="Mineral_wealth.html">   الثروه المعدنيه ومصادر الطاقه  </a></li>   
+ <li><a href="map.html"> خريطه  الطاقه النظيفة </a></li>           
+          <li><a href="ideas.html"> شاركنا بافكارك</a></li>
+             <li><a href="videos.html"> فيديوهات تعليميه   </a></li>
+              </ul>
+        </nav>
+    </header>
+    <section id="about">
+    <h2>حساب البصمه الكربونيه</h2>  
+<hr>
+<fieldset>
+
+<label>كم كيلو متر تسير بالسياره في اليوم؟</label><br>
+<input id="car"type="number"><br>
+
+<label>كم كيلو وات ساعه تستهلك من الكهرباء يوميا</label><br>
+<input id="electric"type="number"><br>
+
+
+<button onclick="calc()">احسب بصمتك الكربونيه </button>
+</fieldset>
+<p id="result"></p>
+
+<script>
+function calc(){
+ let car = document.getElementById("car").value;
+ let elec = document.getElementById("electric").value;
+ let total = (car * 0.12) + (elec * 0.4);
+ document.getElementById("result").innerHTML =
+ "بصمتك الكربونية اليومية تقريبًا: " + total.toFixed(2) + " كجم CO₂ ";
+}
+</script>
+</section>
+
+<footer> 
+        <p>&copy; 2025 جميع الحقوق محفوظة</p>
+    </footer>
+</body>
+</html>
